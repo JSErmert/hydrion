@@ -8,7 +8,7 @@ pyyaml
 gymnasium>=0.29.1
 stable-baselines3[extra]>=2.1.0
 tensorboard
-protobuf==3.20.*     # stable-baselines3 safety pin
+protobuf==7.35.*     # stable-baselines3 safety pin
 
 # Optical Sensors (needed for camera-like pipelines)
 opencv-python
