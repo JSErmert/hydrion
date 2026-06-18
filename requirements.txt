@@ -6,7 +6,7 @@ pyyaml
 
 # Reinforcement Learning
 gymnasium>=0.29.1
-stable-baselines3[extra]>=2.1.0
+stable-baselines3[extra]>=2.9.0
 tensorboard
 protobuf==3.20.*     # stable-baselines3 safety pin
 
